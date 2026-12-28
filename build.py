@@ -65,6 +65,11 @@ for p in sorted(Path('.').glob('*.md')):
     entries.append((first,path,art,escape(label),escape(title),escape(summary),modified))
     md=markdown.Markdown(extensions=['tables','toc'],extension_configs={'toc':{'slugify':slugify_unicode}})
     content=md.convert(body)
+    illustration=p.with_suffix('.png')
+    if f'src="./{illustration.name}"' in content:
+        shutil.copyfile(illustration,out/illustration.name)
+    if p.stem == 'clash-verge-mac-download':
+        content=content.replace('树懒云</a>', '树懒云</a> <small>（推广链接，购买后我可能获得佣金）</small>', 1)
     content=re.sub(r'<a href="(https://lanlan\.shulangyun\.com/[^"]+)"',r'<a rel="sponsored" href="\1"',content)
     # Replace the repeated plan table with the same values laid out as two illustrated rows.
     def plans(table):
