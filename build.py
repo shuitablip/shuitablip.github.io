@@ -8,6 +8,13 @@ import markdown
 from markdown.extensions.toc import slugify_unicode
 
 base = 'https://shuitablip.github.io/'
+invite = 'https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM'
+
+def invite_button(label):
+    return (f'<a class="invite" href="{html.escape(invite)}" target="_blank" '
+            f'rel="sponsored noopener noreferrer" aria-label="{label}（推广邀请，在新标签页打开）">'
+            f'{label}<span aria-hidden="true">↗</span></a>')
+
 out = Path('_site')
 out.mkdir(exist_ok=True)
 escape = html.escape
@@ -28,6 +35,8 @@ for f in [key,Path('little.svg'),Path('big.svg'),Path('style.css'),*Path('.').gl
 pages = {}
 def render(path,title,summary,body,modified):
     url = base+path
+    nav_invite = '' if path else invite_button('直达树懒云')
+    header_attr = '' if path else ' class="home-header"'
     code=f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -35,8 +44,8 @@ def render(path,title,summary,body,modified):
 <meta name="description" content="{escape(summary)}">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/little.svg"><link rel="stylesheet" href="/style.css">
-</head><body id="top"><header><a class="brand" href="/"><img src="/little.svg" width="50" height="50" alt="">树懒小站</a>
-<nav><a href="/#guides">教程目录</a><a href="/subscription-guide.html#plans">套餐对比</a></nav></header>
+</head><body id="top"><header{header_attr}><a class="brand" href="/"><img src="/little.svg" width="50" height="50" alt="">树懒小站</a>
+<nav><a href="/#guides">教程目录</a><a href="/subscription-guide.html#plans">套餐对比</a>{nav_invite}</nav></header>
 <main>{body}</main>
 <footer><span>树懒小站 &nbsp;·&nbsp; shuitablip</span><a href="#top">回到顶部 ↑</a></footer></body></html>'''
     assert not re.search(r'noindex|nofollow',code,re.I)
@@ -93,9 +102,14 @@ render('','节点订阅与 Clash Verge 教程','从每月流量估算到 Clash V
 <section class="hero"><div><div class="kicker">✦　树懒的网络小手册</div>
 <h1>订阅怎么选？<br>连不上怎么<span>办？</span></h1>
 <p>和小树懒一起，算清每月流量，<br>一步步找出连接问题。</p>
-<a class="button" href="#guides">挑一篇教程　↓</a></div>
+<div class="hero-actions"><a class="button" href="#guides">挑一篇教程　↓</a>{invite_button('直达树懒云')}</div></div>
 <div class="scene"><img src="/big.svg" alt="抱着大叶枝的大树懒"><img src="/little.svg" alt="捧着幼苗的小树懒"></div></section>
-<section id="guides"><h2><i></i>教程目录</h2><div class="cards">{cards}</div></section>''',date_of('*.md','build.py'))
+<section id="guides"><h2><i></i>教程目录</h2><div class="cards">{cards}
+<section class="invite-panel">
+<img src="/little.svg" width="96" height="93" alt="">
+<div><h2>选好小树芽还是大树芽了？</h2>
+<p>通过本站邀请链接注册并付费，我可能获得佣金。</p></div>
+{invite_button('去树懒云注册')}</section></div></section>''',date_of('*.md','build.py'))
 
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'
 root=ET.Element('urlset',xmlns=ns)
