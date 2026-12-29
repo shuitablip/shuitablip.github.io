@@ -1,20 +1,19 @@
 {
-  "commit": "3d6ca59523d2b2b790d3fafd5cada3489c0802ac",
+  "commit": "a8b7449fb8b48e742f9ec23905a2f07673e670d5",
   "dates": {
-    "https://shuitablip.github.io/": "2026-12-28",
+    "https://shuitablip.github.io/": "2026-12-29",
     "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html": "2026-12-24",
     "https://shuitablip.github.io/clash-verge-mac-download.html": "2026-12-28",
     "https://shuitablip.github.io/subscription-guide.html": "2026-12-24"
   },
   "pages": {
-    "https://shuitablip.github.io/": "219bbab314ed73b077386fef4533beac73769d642cc58c3ab5b8232146a99e40",
+    "https://shuitablip.github.io/": "3d1bd51ddf9df8a3197017c1683d511fa9c9cbd9b09f2dfd6eddf2003712ab25",
     "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html": "96c4a06987c96f4bd628032aaf1cd76439e199e60a7809e04662cd92a8663174",
     "https://shuitablip.github.io/clash-verge-mac-download.html": "1ef66140a2a522a1e5c1a1a5f4942f025c0532ead15e55c264c7bcd37f3dbf6d",
     "https://shuitablip.github.io/subscription-guide.html": "18fceeb3e69f5ce20aea7ec612f1ea419cbf93f361a501e80210d897234374cf"
   },
-  "status": "HTTP 200",
+  "status": "pending",
   "urls": [
-    "https://shuitablip.github.io/",
-    "https://shuitablip.github.io/clash-verge-mac-download.html"
+    "https://shuitablip.github.io/"
   ]
 }
