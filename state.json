@@ -1,5 +1,5 @@
 {
-  "commit": "d2ef042d2460f00f1bcb44dbc02912ef9fb7a389",
+  "commit": "bef0db61d7e89b7fb305adf0fac8fd265e0c87a7",
   "dates": {
     "https://shuitablip.github.io/": "2026-12-31",
     "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html": "2026-12-31",
@@ -10,14 +10,14 @@
   },
   "pages": {
     "https://shuitablip.github.io/": "7ae01d8e9ab50d37853775e0fb87a1d834a91a23e4a1a7ee6a1d8d433328d0da",
-    "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html": "8562597dd06d5508c4f69ccf2bf58891757fa70525e4dd49461539a3de11f3e2",
+    "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html": "0632701c0d8cdd8c573b49f8a0240939a140af24f2c43fbfb968fc76c2fd99d7",
     "https://shuitablip.github.io/clash-verge-mac-download.html": "b1960937798e38e2fba73b4f1c32af8d5c50c249e5f32959254562a40c56fcd8",
     "https://shuitablip.github.io/clash-verge-no-nodes.html": "0e77e0833ad0add315d91878e0ded1d629efed3089ee077d52bbe78bad1f556d",
     "https://shuitablip.github.io/new-year-codes.html": "9ce98c080c4e942cc0b0850705d929577cd24149f3863a5d0aa64a8fe68a487f",
     "https://shuitablip.github.io/subscription-guide.html": "4cd02e7a4a97eb1fa2d8802cb7119442b452877b58f7a7a1b7a66eccb241bedc"
   },
-  "status": "HTTP 200",
+  "status": "pending",
   "urls": [
-    "https://shuitablip.github.io/subscription-guide.html"
+    "https://shuitablip.github.io/clash-verge-connection-troubleshooting.html"
   ]
 }
