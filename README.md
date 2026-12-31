@@ -16,7 +16,7 @@
 | :--- | :--- |
 | **还没买**，每月 10 元够吗？ | [按自己的用量选套餐](./subscription-guide.md) |
 | **用 Mac**，两个 DMG 选哪个？ | [对照芯片和文件名](./clash-verge-mac-download.md) |
-| **装好了**，一个节点都没有 | [按官方图示导入订阅](https://www.clashverge.dev/guide/quickstart.html) |
+| **装好了**，一个节点都没有 | [按官方图示导入订阅](https://shuitablip.github.io/clash-verge-no-nodes.html) |
 | **有节点**，网页却打不开 | [按 5 个步骤排查](./clash-verge-connection-troubleshooting.md) |
 
 > [!TIP]
