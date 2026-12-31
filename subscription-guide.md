@@ -68,3 +68,5 @@
 - 退款与升级规则是什么？
 
 选适合自己的套餐，比单纯追求最低价格更重要。
+
+下一步：[Clash Verge Rev 装好了，为什么一个节点都没有？](https://shuitablip.github.io/clash-verge-no-nodes.html)
