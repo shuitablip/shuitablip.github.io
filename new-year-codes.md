@@ -6,6 +6,6 @@
 
 | 机场 | 优惠码 | 折扣 | 截止时间（北京时间） |
 | --- | --- | --- | --- |
-| [树懒云链接](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM) | `树懒双旦好礼` | 8 折 | 2027-01-03 23:59 |
+| [树懒云链接](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR) | `树懒双旦好礼` | 8 折 | 2027-01-03 23:59 |
 
 按[订阅页](https://lanlan.shulangyun.com/#/plans)月付标价估算，小树芽 138 GB 折后 ¥7.92，大树芽 288 GB 折后 ¥15.92。

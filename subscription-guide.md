@@ -32,7 +32,7 @@
 
 ## 三、10～20 元预算，可以参考什么？
 
-### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM)
+### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR)
 
 如果你希望控制月度预算，同时保留多个地区的节点选择，可以看看树懒云的两档套餐。
 
@@ -58,7 +58,7 @@
 
 ### 查看套餐
 
-[🌳 查看树懒云套餐与注册入口](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM)
+[🌳 查看树懒云套餐与注册入口](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR)
 
 ## 四、购买前最后检查
 

@@ -51,7 +51,7 @@ TUN 模式涉及虚拟网卡和系统路由，使用前先阅读官方说明。
 
 ## 订阅服务参考
 
-### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM)
+### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR)
 
 如果你已经解决客户端配置问题，希望找一款预算在 10～20 元/月的节点订阅，可以了解树懒云。
 

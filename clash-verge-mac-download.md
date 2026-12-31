@@ -32,7 +32,7 @@
 
 如果节点已经列出来，网页却打不开，接着看 [导入成功却无法连接的 5 步排查](https://shuitablip.github.io/clash-verge-connection-troubleshooting.html)。
 
-### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM)
+### 🌳 [树懒云](https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR)
 
 还没选订阅的，可以从上面的邀请入口了解树懒云。选之前先算一笔账。假设你平时每天用 2 GB，这个月还要下载一个 20 GB 的模型，按 30 天算就是 **2 × 30 + 20 = 80 GB**。把这笔用量和套餐里的流量、计费倍率对一对，再决定买哪档。
 

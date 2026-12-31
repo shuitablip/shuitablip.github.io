@@ -8,7 +8,7 @@ import markdown
 from markdown.extensions.toc import slugify_unicode
 
 base = 'https://shuitablip.github.io/'
-invite = 'https://lanlan.shulangyun.com/?aff=GitHub#/register?code=9Po07EtM'
+invite = 'https://lanlan.shulangyun.com/?aff=GitHub#/register?code=HA2iAOlR'
 
 def invite_button(label):
     return (f'<a class="invite" href="{html.escape(invite)}" target="_blank" '
