@@ -41,3 +41,5 @@
 - [Apple 支持 · 从「关于本机」辨认 Mac 芯片](https://support.apple.com/zh-cn/116943)
 - [GitHub 文档 · 下载源码和发行版文件](https://docs.github.com/zh/repositories/working-with-files/using-files/downloading-files-from-github)
 - [Clash Verge Rev · 本文示例版本 v2.6.0](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0)
+
+下一步：[Clash Verge Rev 装好了，为什么一个节点都没有？](https://shuitablip.github.io/clash-verge-no-nodes.html)
